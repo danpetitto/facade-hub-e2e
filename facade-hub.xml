@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Facade Hub</title>
+<link>https://example.com/</link>
+<description>Zprávy ze světa fasád a zateplování</description>
+<language>cs</language>
+<item>
+<title>Mráz zastavil zateplování bytového domu v Kamenné Lhotce</title>
+<link>https://example.com/clanky/fasady-v-zime/?utm_source=rss</link>
+<guid isPermaLink="false">fh-1</guid>
+<pubDate>Mon, 30 Nov 2026 06:32:30 +0000</pubDate>
+<description>Stavební firma Omítky Brázda v pondělí 30. listopadu ráno zastavila zateplování bytového domu v Kamenné Lhotce, protože teplota klesla na minus devět stupňů. Lepidlo na izolační desky se podle výrobce nesmí nanášet pod pět stupňů. Práce mají pokračovat nejdříve 14. prosince.</description>
+<enclosure url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" type="image/jpeg" length="195858"/>
+</item>
+<item>
+<title>Radnice v Javorné Vsi rozdělí sto tisíc na opravy fasád</title>
+<link>https://example.com/?p=42</link>
+<guid isPermaLink="false">fh-2</guid>
+<pubDate>Mon, 30 Nov 2026 05:32:30 +0000</pubDate>
+<description>Zastupitelé Javorné Vsi v neděli 29. listopadu schválili dotační program na opravy historických fasád za sto tisíc korun. Majitelé domů na návsi mohou žádat o příspěvek až dvacet tisíc korun do konce ledna. Obec tím chce zachránit sedm domů z let 1890 až 1910.</description>
+<enclosure url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" type="image/jpeg" length="195858"/>
+</item>
+<item>
+<title>Výstava o zateplení v Bořetínském Mlýně láká na ukázky omítek</title>
+<link>https://www.example.com/clanky/zatepleni</link>
+<guid isPermaLink="false">fh-3</guid>
+<pubDate>Mon, 30 Nov 2026 04:32:30 +0000</pubDate>
+<description>Spolek Facade Hub v pondělí 30. listopadu otevřel v Bořetínském Mlýně výstavu o zateplování starých domů. Návštěvníci si mohou vyzkoušet nanášení vápenné omítky na zkušební stěnu. Výstava potrvá do 6. prosince a vstup je zdarma.</description>
+<enclosure url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" type="image/jpeg" length="195858"/>
+</item>
+</channel>
+</rss>

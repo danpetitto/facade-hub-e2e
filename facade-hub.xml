@@ -1,33 +1,57 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
 <channel>
-<title>Facade Hub</title>
-<link>https://example.com/</link>
-<description>Zprávy ze světa fasád a zateplování</description>
-<language>cs</language>
-<item>
-<title>Mráz zastavil zateplování bytového domu v Kamenné Lhotce</title>
-<link>https://example.com/clanky/fasady-v-zime/?utm_source=rss</link>
-<guid isPermaLink="false">fh-1</guid>
-<pubDate>Mon, 30 Nov 2026 06:32:30 +0000</pubDate>
-<description>Stavební firma Omítky Brázda v pondělí 30. listopadu ráno zastavila zateplování bytového domu v Kamenné Lhotce, protože teplota klesla na minus devět stupňů. Lepidlo na izolační desky se podle výrobce nesmí nanášet pod pět stupňů. Práce mají pokračovat nejdříve 14. prosince.</description>
-<media:content url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Radnice v Javorné Vsi rozdělí sto tisíc na opravy fasád</title>
-<link>https://example.com/?p=42</link>
-<guid isPermaLink="false">fh-2</guid>
-<pubDate>Mon, 30 Nov 2026 05:32:30 +0000</pubDate>
-<description>Zastupitelé Javorné Vsi v neděli 29. listopadu schválili dotační program na opravy historických fasád za sto tisíc korun. Majitelé domů na návsi mohou žádat o příspěvek až dvacet tisíc korun do konce ledna. Obec tím chce zachránit sedm domů z let 1890 až 1910.</description>
-<media:content url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-<title>Výstava o zateplení v Bořetínském Mlýně láká na ukázky omítek</title>
-<link>https://www.example.com/clanky/zatepleni</link>
-<guid isPermaLink="false">fh-3</guid>
-<pubDate>Mon, 30 Nov 2026 04:32:30 +0000</pubDate>
-<description>Spolek Facade Hub v pondělí 30. listopadu otevřel v Bořetínském Mlýně výstavu o zateplování starých domů. Návštěvníci si mohou vyzkoušet nanášení vápenné omítky na zkušební stěnu. Výstava potrvá do 6. prosince a vstup je zdarma.</description>
-<media:content url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" medium="image" type="image/jpeg"/>
-</item>
+	<title>Facade Hub</title>
+	<atom:link href="https://example.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://example.com</link>
+	<description>Zprávy ze světa fasád a zateplování</description>
+	<lastBuildDate>Mon, 30 Nov 2026 07:56:26 +0000</lastBuildDate>
+	<language>cs</language>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.7.1</generator>
+	<item>
+		<title>V Lipové Hájence popraskala omítka na nové škole po nočním mrazu</title>
+		<link>https://example.com/clanky/omitky-v-mrazu/</link>
+		<dc:creator><![CDATA[Redakce]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 07:56:26 +0000</pubDate>
+		<category><![CDATA[Zprávy]]></category>
+		<guid isPermaLink="false">fh-4</guid>
+		<description><![CDATA[Na fasádě nové základní školy v Lipové Hájence se v úterý 1. prosince ráno objevily trhliny dlouhé až dva metry. Stavební dozor podle starosty zjistil, že omítka se nanášela při teplotě kolem nuly. Opravu zaplatí dodavatel do konce ledna.]]></description>
+		<content:encoded><![CDATA[<p>Na fasádě nové základní školy v Lipové Hájence se v úterý 1. prosince ráno objevily trhliny dlouhé až dva metry. Stavební dozor podle starosty zjistil, že omítka se nanášela při teplotě kolem nuly. Opravu zaplatí dodavatel do konce ledna.</p>]]></content:encoded>
+		<slash:comments>0</slash:comments>
+		<enclosure url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" length="195858" type="image/jpeg" />
+	</item>
+	<item>
+		<title>Družstvo Vrbové Domky dostalo tři miliony na zateplení pěti paneláků</title>
+		<link>https://example.com/?p=44</link>
+		<dc:creator><![CDATA[Redakce]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 06:56:26 +0000</pubDate>
+		<category><![CDATA[Zprávy]]></category>
+		<guid isPermaLink="false">fh-5</guid>
+		<description><![CDATA[Bytové družstvo Vrbové Domky v pondělí 30. listopadu získalo dotaci tři miliony korun na zateplení pěti panelových domů. Práce začnou v dubnu a mají snížit spotřebu tepla zhruba o třetinu. Nájemníci zaplatí zbytek z fondu oprav.]]></description>
+		<content:encoded><![CDATA[<p>Bytové družstvo Vrbové Domky v pondělí 30. listopadu získalo dotaci tři miliony korun na zateplení pěti panelových domů. Práce začnou v dubnu a mají snížit spotřebu tepla zhruba o třetinu. Nájemníci zaplatí zbytek z fondu oprav.</p>]]></content:encoded>
+		<slash:comments>0</slash:comments>
+		<enclosure url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" length="195858" type="image/jpeg" />
+	</item>
+	<item>
+		<title>Kraj prodloužil příjem žádostí o kotlíkové a fasádní dotace do února</title>
+		<link>https://www.example.com/clanky/dotace-na-zatepleni</link>
+		<dc:creator><![CDATA[Redakce]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 05:56:26 +0000</pubDate>
+		<category><![CDATA[Zprávy]]></category>
+		<guid isPermaLink="false">fh-6</guid>
+		<description><![CDATA[Krajský úřad v pondělí 30. listopadu prodloužil termín pro žádosti o dotace na zateplení fasád a výměnu kotlů do 15. února. Důvodem je podle mluvčí zpoždění při zpracování dokladů od stavebních firem. Žádosti lze podat i elektronicky.]]></description>
+		<content:encoded><![CDATA[<p>Krajský úřad v pondělí 30. listopadu prodloužil termín pro žádosti o dotace na zateplení fasád a výměnu kotlů do 15. února. Důvodem je podle mluvčí zpoždění při zpracování dokladů od stavebních firem. Žádosti lze podat i elektronicky.</p>]]></content:encoded>
+		<slash:comments>0</slash:comments>
+		<enclosure url="https://storage.googleapis.com/staging.voxtox-83c4a.appspot.com/tracklist_photo/1baa00a5-88b2-4738-8be0-091db4db122b.jpg" length="195858" type="image/jpeg" />
+	</item>
 </channel>
 </rss>
